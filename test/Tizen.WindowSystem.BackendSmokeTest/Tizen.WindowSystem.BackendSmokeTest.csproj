@@ -31,7 +31,6 @@
     <PackageReference Include="Tizen.NET.Sdk" Version="1.0.9" />
     <ProjectReference Include="../../src/Tizen/Tizen.csproj" />
     <ProjectReference Include="../../src/Tizen.Applications.Common/Tizen.Applications.Common.csproj" />
-    <ProjectReference Include="../../src/Tizen.Applications.ComponentBased/Tizen.Applications.ComponentBased.csproj" />
     <ProjectReference Include="../../src/Tizen.Log/Tizen.Log.csproj" />
     <ProjectReference Include="../../src/Tizen.NUI/Tizen.NUI.csproj" />
     <ProjectReference Include="../../src/Tizen.WindowSystem/Tizen.WindowSystem.csproj" />
