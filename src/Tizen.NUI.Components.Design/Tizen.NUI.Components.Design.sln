@@ -14,8 +14,6 @@ Project("{9A19103F-16F7-4668-BE54-9A1E7A4F7556}") = "Tizen", "..\Tizen\Tizen.csp
 EndProject
 Project("{9A19103F-16F7-4668-BE54-9A1E7A4F7556}") = "Tizen.Log", "..\Tizen.Log\Tizen.Log.csproj", "{837994B4-B99D-4EFE-B6FF-1BE17EE78711}"
 EndProject
-Project("{9A19103F-16F7-4668-BE54-9A1E7A4F7556}") = "Tizen.Applications.ComponentBased", "..\Tizen.Applications.ComponentBased\Tizen.Applications.ComponentBased.csproj", "{9E33915C-5B4A-4D6F-A823-1EBADA20E130}"
-EndProject
 Project("{9A19103F-16F7-4668-BE54-9A1E7A4F7556}") = "Tizen.NUI.Components", "..\Tizen.NUI.Components\Tizen.NUI.Components.csproj", "{F47F8F32-A9A8-4C74-BE4C-AFF7C9F93F79}"
 EndProject
 Project("{9A19103F-16F7-4668-BE54-9A1E7A4F7556}") = "Tizen.System.Information", "..\Tizen.System.Information\Tizen.System.Information.csproj", "{96096FEC-6184-424F-AF10-43D0AA16A6FB}"
@@ -106,18 +104,6 @@ Global
 		{837994B4-B99D-4EFE-B6FF-1BE17EE78711}.Release|x64.Build.0 = Release|Any CPU
 		{837994B4-B99D-4EFE-B6FF-1BE17EE78711}.Release|x86.ActiveCfg = Release|Any CPU
 		{837994B4-B99D-4EFE-B6FF-1BE17EE78711}.Release|x86.Build.0 = Release|Any CPU
-		{9E33915C-5B4A-4D6F-A823-1EBADA20E130}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
-		{9E33915C-5B4A-4D6F-A823-1EBADA20E130}.Debug|Any CPU.Build.0 = Debug|Any CPU
-		{9E33915C-5B4A-4D6F-A823-1EBADA20E130}.Debug|x64.ActiveCfg = Debug|Any CPU
-		{9E33915C-5B4A-4D6F-A823-1EBADA20E130}.Debug|x64.Build.0 = Debug|Any CPU
-		{9E33915C-5B4A-4D6F-A823-1EBADA20E130}.Debug|x86.ActiveCfg = Debug|Any CPU
-		{9E33915C-5B4A-4D6F-A823-1EBADA20E130}.Debug|x86.Build.0 = Debug|Any CPU
-		{9E33915C-5B4A-4D6F-A823-1EBADA20E130}.Release|Any CPU.ActiveCfg = Release|Any CPU
-		{9E33915C-5B4A-4D6F-A823-1EBADA20E130}.Release|Any CPU.Build.0 = Release|Any CPU
-		{9E33915C-5B4A-4D6F-A823-1EBADA20E130}.Release|x64.ActiveCfg = Release|Any CPU
-		{9E33915C-5B4A-4D6F-A823-1EBADA20E130}.Release|x64.Build.0 = Release|Any CPU
-		{9E33915C-5B4A-4D6F-A823-1EBADA20E130}.Release|x86.ActiveCfg = Release|Any CPU
-		{9E33915C-5B4A-4D6F-A823-1EBADA20E130}.Release|x86.Build.0 = Release|Any CPU
 		{F47F8F32-A9A8-4C74-BE4C-AFF7C9F93F79}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
 		{F47F8F32-A9A8-4C74-BE4C-AFF7C9F93F79}.Debug|Any CPU.Build.0 = Debug|Any CPU
 		{F47F8F32-A9A8-4C74-BE4C-AFF7C9F93F79}.Debug|x64.ActiveCfg = Debug|Any CPU
