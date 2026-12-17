@@ -152,14 +152,22 @@ namespace Tizen.NUI.WindowSystem.Shell
         internal int GetWindowId(IntPtr window)
         {
 #if BUILD_TCORE_ENABLE
-            int result = global::Tizen.NUI.WindowSystem.Interop.TizenCoreWl.WindowGetNativeSurface(window, out IntPtr surface);
+            int result = global::Tizen.NUI.WindowSystem.Interop.TizenCoreWl.WindowGetResourceId(window, out uint id);
             ErrorCodeThrow(result);
-            if (surface == IntPtr.Zero)
-                throw new InvalidOperationException("Failed to get native window surface");
-
-            uint id = global::Tizen.NUI.WindowSystem.Interop.TizenCoreWl.ProxyGetId(surface);
             if (id == 0)
-                throw new InvalidOperationException("Native window surface has no Wayland object ID");
+            {
+                result = global::Tizen.NUI.WindowSystem.Interop.TizenCoreWl.WindowGetDisplay(window, out IntPtr display);
+                ErrorCodeThrow(result);
+                if (display != IntPtr.Zero)
+                {
+                    result = global::Tizen.NUI.WindowSystem.Interop.TizenCoreWl.DisplaySync(display);
+                    ErrorCodeThrow(result);
+                    result = global::Tizen.NUI.WindowSystem.Interop.TizenCoreWl.WindowGetResourceId(window, out id);
+                    ErrorCodeThrow(result);
+                }
+            }
+            if (id == 0)
+                throw new InvalidOperationException("Native window has no resource ID");
 
             return unchecked((int)id);
 #elif !BUILD_EFL_DISABLE
