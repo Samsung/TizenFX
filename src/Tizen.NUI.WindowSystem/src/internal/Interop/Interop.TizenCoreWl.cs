@@ -9,7 +9,6 @@ namespace Tizen.NUI.WindowSystem
         {
             const string lib = "libtizen-core-wl.so.0";
             const string glib = "libglib-2.0.so.0";
-            const string waylandClient = "libwayland-client.so.0";
 
             [DllImport(lib, EntryPoint = "tizen_core_wl_init")]
             internal static extern int Init();
@@ -29,11 +28,11 @@ namespace Tizen.NUI.WindowSystem
             [DllImport(lib, EntryPoint = "tizen_core_wl_display_destroy")]
             internal static extern int DisplayDestroy(IntPtr display);
 
-            [DllImport(lib, EntryPoint = "tizen_core_wl_window_get_native_surface")]
-            internal static extern int WindowGetNativeSurface(IntPtr window, out IntPtr surface);
+            [DllImport(lib, EntryPoint = "tizen_core_wl_window_get_resource_id")]
+            internal static extern int WindowGetResourceId(IntPtr window, out uint resourceId);
 
-            [DllImport(waylandClient, EntryPoint = "wl_proxy_get_id")]
-            internal static extern uint ProxyGetId(IntPtr proxy);
+            [DllImport(lib, EntryPoint = "tizen_core_wl_display_sync")]
+            internal static extern int DisplaySync(IntPtr display);
 
             [DllImport(lib, EntryPoint = "tizen_core_wl_window_get_display")]
             internal static extern int WindowGetDisplay(IntPtr window, out IntPtr display);
