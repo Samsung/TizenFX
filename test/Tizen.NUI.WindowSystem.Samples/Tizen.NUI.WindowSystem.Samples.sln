@@ -9,8 +9,6 @@ Project("{9A19103F-16F7-4668-BE54-9A1E7A4F7556}") = "Tizen", "..\..\src\Tizen\Ti
 EndProject
 Project("{9A19103F-16F7-4668-BE54-9A1E7A4F7556}") = "Tizen.Applications.Common", "..\..\src\Tizen.Applications.Common\Tizen.Applications.Common.csproj", "{45707C86-C0ED-43ED-9D90-4220227A3594}"
 EndProject
-Project("{9A19103F-16F7-4668-BE54-9A1E7A4F7556}") = "Tizen.Applications.ComponentBased", "..\..\src\Tizen.Applications.ComponentBased\Tizen.Applications.ComponentBased.csproj", "{5989CACE-99D0-4451-AFAE-F1D58513F036}"
-EndProject
 Project("{9A19103F-16F7-4668-BE54-9A1E7A4F7556}") = "Tizen.Log", "..\..\src\Tizen.Log\Tizen.Log.csproj", "{4B9C1B77-04A2-4C01-ACCF-55BDD5AE100A}"
 EndProject
 Project("{9A19103F-16F7-4668-BE54-9A1E7A4F7556}") = "Tizen.System.SystemSettings", "..\..\src\Tizen.System.SystemSettings\Tizen.System.SystemSettings.csproj", "{13C02599-ECD1-4473-9483-25B3120A169C}"
@@ -43,10 +41,6 @@ Global
 		{45707C86-C0ED-43ED-9D90-4220227A3594}.Debug|Any CPU.Build.0 = Debug|Any CPU
 		{45707C86-C0ED-43ED-9D90-4220227A3594}.Release|Any CPU.ActiveCfg = Release|Any CPU
 		{45707C86-C0ED-43ED-9D90-4220227A3594}.Release|Any CPU.Build.0 = Release|Any CPU
-		{5989CACE-99D0-4451-AFAE-F1D58513F036}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
-		{5989CACE-99D0-4451-AFAE-F1D58513F036}.Debug|Any CPU.Build.0 = Debug|Any CPU
-		{5989CACE-99D0-4451-AFAE-F1D58513F036}.Release|Any CPU.ActiveCfg = Release|Any CPU
-		{5989CACE-99D0-4451-AFAE-F1D58513F036}.Release|Any CPU.Build.0 = Release|Any CPU
 		{4B9C1B77-04A2-4C01-ACCF-55BDD5AE100A}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
 		{4B9C1B77-04A2-4C01-ACCF-55BDD5AE100A}.Debug|Any CPU.Build.0 = Debug|Any CPU
 		{4B9C1B77-04A2-4C01-ACCF-55BDD5AE100A}.Release|Any CPU.ActiveCfg = Release|Any CPU

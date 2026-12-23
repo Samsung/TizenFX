@@ -21,7 +21,6 @@
 /src/Tizen.Applications.ComponentBased.ComponentManager/ @upple @hjhun @pjh9216
 /src/Tizen.Applications.ComponentBased.Default/ @upple @hjhun @pjh9216
 /src/Tizen.Applications.ComponentBased.Port/ @upple @hjhun @pjh9216
-/src/Tizen.Applications.ComponentBased/ @upple @hjhun @pjh9216
 /src/Tizen.Applications.DataControl/ @jusung-son @hjhun @kilig
 /src/Tizen.Applications.EventManager/ @jusung-son @hjhun @kilig
 /src/Tizen.Applications.MessagePort/ @jusung-son @hjhun @kilig
@@ -92,7 +91,6 @@
 /src/Tizen.NUI/ @dongsug-song @bshsqa @rabbitfor @JoogabYun @jaehyun0cho
 /test/NUITestSample/ @dongsug-song @bshsqa @rabbitfor @JoogabYun @jaehyun0cho
 /test/NUITizenGallery/ @dongsug-song @bshsqa @rabbitfor @JoogabYun @jaehyun0cho
-/test/Tizen.NUI.ComponentApplication/ @bshsqa @rabbitfor @JoogabYun @jaehyun0cho
 /test/Tizen.NUI.Samples/ @dongsug-song @bshsqa @rabbitfor @JoogabYun @jaehyun0cho
 /test/Tizen.NUI.SeamlessSamples/ @dongsug-song @bshsqa @rabbitfor @JoogabYun @jaehyun0cho
 /test/Tizen.NUI.StyleGuide/ @dongsug-song @bshsqa @rabbitfor @JoogabYun @jaehyun0cho
