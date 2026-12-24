@@ -43,7 +43,7 @@ namespace Tizen.NUI.ParticleSystem
         /// Second constructor
         /// </summary>
         /// <remarks>
-        /// Second constructor should be overriden by the implementation.
+        /// Second constructor should be overridden by the implementation.
         /// It allows passing variable number of arguments for processing.
         /// It is called immediately following the class constructor.
         /// </remarks>
@@ -144,7 +144,7 @@ namespace Tizen.NUI.ParticleSystem
         /// <remarks>
         /// ParticleModifier is a generic type that will call back into the given ParticleModifierInterface
         /// instance.
-        /// The instance of T (derived from ParticleModifierInterface) is created internally and own by the
+        /// The instance of T (derived from ParticleModifierInterface) is created internally and owned by the
         /// ParticleModifier.
         /// The constructor takes variable number of arguments which is processed when called ParticleModifierInterface.Construct()
         /// </remarks>
