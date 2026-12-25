@@ -41,7 +41,7 @@ namespace Tizen.NUI.ParticleSystem
         /// Second constructor
         /// </summary>
         /// <remarks>
-        /// Second constructor should be overriden by the implementation.
+        /// Second constructor should be overridden by the implementation.
         /// It allows passing variable number of arguments for processing.
         /// It is called immediately following the class constructor.
         /// </remarks>
@@ -56,7 +56,7 @@ namespace Tizen.NUI.ParticleSystem
         /// </summary>
         /// <remarks>
         /// This callback is responsible for spawning new particles. To spawn new particle,
-        /// emitter.NewParticle() must be call. Number of particles to emit is given as 'count'.
+        /// emitter.NewParticle() must be called. Number of particles to emit is given as 'count'.
         ///
         /// This callback runs on the Update thread! It should avoid using NUI objects.
         ///
@@ -74,7 +74,7 @@ namespace Tizen.NUI.ParticleSystem
         /// Initializes ParticleSource
         /// </summary>
         /// <remarks>
-        /// This callback should be overriden in order to initialise the ParticleSource.
+        /// This callback should be overridden in order to initialise the ParticleSource.
         /// It is called after ParticleEmitter.SetSource() and runs on the Event thread.
         /// It is the only place where ParticleSource may use NUI objects.
         /// </remarks>
@@ -166,7 +166,7 @@ namespace Tizen.NUI.ParticleSystem
         /// <remarks>
         /// ParticleSource is a generic type that will call back into the given ParticleSourceInterface
         /// instance.
-        /// The instance of T (derived from ParticleSourceInterface) is created internally and own by the
+        /// The instance of T (derived from ParticleSourceInterface) is created internally and owned by the
         /// ParticleSource.
         /// The constructor takes variable number of arguments which is processed when called ParticleSourceInterface.Construct()
         /// </remarks>

@@ -89,7 +89,7 @@ namespace Tizen.NUI.BaseComponents.VectorGraphics
         /// The intersection with clip drawable is determined and only the resulting pixels from own drawable are rendered.
         /// </summary>
         /// <param name="clip">The clip drawable object.</param>
-        /// <exception cref="Exception"> Drawable clpping failed. </exception>
+        /// <exception cref="Exception"> Drawable clipping failed. </exception>
         /// <exception cref="ArgumentNullException"> Thrown when drawable is null. </exception>
         /// <since_tizen> 9 </since_tizen>
         public void ClipPath(Drawable clip)
@@ -102,7 +102,7 @@ namespace Tizen.NUI.BaseComponents.VectorGraphics
             if (NDalicPINVOKE.SWIGPendingException.Pending) throw NDalicPINVOKE.SWIGPendingException.Retrieve();
             if (!ret)
             {
-                throw new Exception("Drawable clipping failed or clip drawable is already added other drawable or canvas.");
+                throw new Exception("Drawable clipping failed or clip drawable is already added to another drawable or canvas.");
             }
         }
 
@@ -124,7 +124,7 @@ namespace Tizen.NUI.BaseComponents.VectorGraphics
             if (NDalicPINVOKE.SWIGPendingException.Pending) throw NDalicPINVOKE.SWIGPendingException.Retrieve();
             if (!ret)
             {
-                throw new Exception("Drawable masking failed or mask drawable is already added other drawable or canvas.");
+                throw new Exception("Drawable masking failed or mask drawable is already added to another drawable or canvas.");
             }
         }
 
