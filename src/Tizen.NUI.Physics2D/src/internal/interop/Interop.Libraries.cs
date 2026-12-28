@@ -20,6 +20,14 @@ namespace Tizen.NUI.Physics2D
     {
         internal static partial class Libraries
         {
+#pragma warning disable CA2255 // Register before any assembly P/Invoke can run.
+            [global::System.Runtime.CompilerServices.ModuleInitializer]
+            internal static void InitializeDaliResolver()
+            {
+                Tizen.NUI.DaliNativeLibrary.Register(typeof(Libraries).Assembly);
+            }
+#pragma warning restore CA2255
+
 #if __MACOS__
             public const string Physics2D = "libdali2-csharp-binder-physics-2d.dylib";
 #else
