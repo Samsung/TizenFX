@@ -21,6 +21,14 @@ namespace Tizen.NUI.Extension
     {
         internal static partial class RiveAnimationView
         {
+#pragma warning disable CA2255 // Register before any assembly P/Invoke can run.
+            [global::System.Runtime.CompilerServices.ModuleInitializer]
+            internal static void InitializeDaliResolver()
+            {
+                Tizen.NUI.DaliNativeLibrary.Register(typeof(RiveAnimationView).Assembly);
+            }
+#pragma warning restore CA2255
+
             public const string Lib = "libdali2-csharp-binder-rive-animation.so";
 
             [global::System.Runtime.InteropServices.DllImport(Lib, EntryPoint = "CSharp_Dali_RiveAnimationView_New__SWIG_0")]
