@@ -19,6 +19,14 @@ namespace Tizen.NUI.Scene3D
     {
         internal static partial class Libraries
         {
+#pragma warning disable CA2255 // Register before any assembly P/Invoke can run.
+            [global::System.Runtime.CompilerServices.ModuleInitializer]
+            internal static void InitializeDaliResolver()
+            {
+                Tizen.NUI.DaliNativeLibrary.Register(typeof(Libraries).Assembly);
+            }
+#pragma warning restore CA2255
+
             public const string Scene3D = "libdali2-csharp-binder-scene3d.so";
         }
     }
